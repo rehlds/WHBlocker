@@ -24,6 +24,18 @@ This is an inventory of surviving evidence, **not** a release list and not a gra
 
 These dates establish the attachment, not necessarily publication. In particular, 1.4/1.4.2 beta evidence already appears before the April attachment batch. The author changelog also mentions 1.3 Beta; an exact public release date and original archive have not been established.
 
+## Early release announcements recovered from the original C-S.net.ua thread
+
+| Version | Author announcement (forum time) | Surviving binary evidence |
+| --- | --- | --- |
+| 1.3 Beta | Listed as a beta in the [author changelog](https://c-s.net.ua/forum/topic59883.html?mode=linear); exact date not established. | No ZIP found. |
+| 1.3.5 | [2014-02-28 13:06, post #94](https://c-s.net.ua/forum/topic59883s80.html) | Same-day logs report 1.3.5 Beta. No ZIP found. |
+| 1.4.2 | [2014-03-11 18:55, post #415](https://c-s.net.ua/forum/topic59883s400.html) | [March 12 runtime reports 1.4.2 Beta](https://c-s.net.ua/forum/topic59883s420.html). The author labels the file attached April 11 *Mini-Stable*; it is not established to be the same binary as the March beta. |
+| 1.4.7 | [2014-03-23 18:05, post #849](https://c-s.net.ua/forum/topic59883s840.html) | No ZIP found. The same page contains a user's report of running the preceding 1.4.6 build. |
+| 1.4.8 | [2014-03-23 19:50, post #858](https://c-s.net.ua/forum/topic59883s840.html) | The author labels the April 11 attachment *Stable*. April 11 is the attachment date, not the announcement date. |
+
+The author changelog also mentions 1.3.3, 1.4, 1.4.1, 1.4.5 and 1.4.6. No reliable evidence for version numbers 1.0–1.2 or any ZIP earlier than 1.4.2 Mini-Stable was located in this pass. Attachment listings do not establish checksums or confirm that a file is presently retrievable.
+
 ## Other surviving attachments
 
 | Version | Another user's attachment date |
