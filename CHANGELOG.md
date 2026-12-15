@@ -4,6 +4,8 @@ Notable changes to WHBlocker are documented here. This historical reconstruction
 
 A date in a heading is the date on the cited author announcement, not a build date or a GitHub upload date. Undated headings mean the original publication date has not been verified. Attachment dates mark when a named file appeared in the forum; they do not prove first publication, byte-for-byte authenticity, or archival availability. Unless indicated otherwise, change summaries are paraphrased from the [author's changelog][author].
 
+DEV-CS carried WHBlocker as resource #76. The Wayback index records [resource][devcs] and [updates][devcs-updates] captures. Their contents could not be verified, so those captures are recorded as leads, not used as evidence for dates or changes.
+
 ## [Unreleased]
 
 No new WHBlocker runtime changes. Repository maintenance does not create an upstream release.
@@ -416,3 +418,6 @@ This is the earliest numbered release in the surviving changelog, not proof that
 [14beta]: https://c-s.net.ua/forum/topic59883s380.html
 [135]: https://c-s.net.ua/forum/topic59883.html?p=552506&view=findpost
 [135beta]: https://c-s.net.ua/forum/topic59883s80.html
+
+[devcs]: https://web.archive.org/web/20231207003413/https://dev-cs.ru/resources/76/
+[devcs-updates]: https://web.archive.org/web/20170913174202/http://dev-cs.ru:80/resources/76/updates
