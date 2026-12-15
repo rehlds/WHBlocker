@@ -280,6 +280,12 @@ A [forum attachment][696zip] was added on 2018-11-06. [Surviving notes][696].
 
 - Corrected a rare crash, a field-of-view bug, and delayed visibility updates.
 
+## [1.5.94]
+
+### Added
+
+- Supported Windows XP and Windows Server 2003.
+
 ## [1.5]
 
 The original ZIP is labeled `1.5`; the [author's changelog][author] calls it `1.5.0`.
@@ -295,12 +301,6 @@ The original ZIP is labeled `1.5`; the [author's changelog][author] calls it `1.
 ### Fixed
 
 - Corrected overview rendering, solid-object and entity visibility checks, and missing emitted sounds.
-
-## [1.5.94]
-
-### Added
-
-- Supported Windows XP and Windows Server 2003.
 
 ## [1.4.8] - 2014-03-23
 
