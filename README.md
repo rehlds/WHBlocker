@@ -1,12 +1,14 @@
 # WHBlocker
 
+[![GoldSrc](https://img.shields.io/badge/engine-GoldSrc-ef8632)](https://developer.valvesoftware.com/wiki/GoldSrc) [![Metamod plugin](https://img.shields.io/badge/loader-Metamod-526bb4)](https://metamod.org/) [![Linux and Windows](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-556d61)](#compatibility) [![Historical archive](https://img.shields.io/badge/status-Historical%20archive-6e7781)](RELEASE-PROVENANCE.md)
+
 **A server-side Metamod plugin for GoldSrc, originally written by s1lent.**
 
 WHBlocker was built to limit the information that wallhacks and ESP overlays can use. It runs on the server, with no separate anti-cheat installation on players' computers. The original documentation covers Counter-Strike 1.6, Counter-Strike: Condition Zero, and Half-Life.
 
 This repository is a **community archive in progress**. It preserves version history, links to original announcements, and adds practical notes for server operators. It is not a new implementation, an upstream repository, or a claim that the original binaries were rebuilt from source.
 
-**[Release history & sources](RELEASE-PROVENANCE.md)** · **[Original author thread](https://c-s.net.ua/forum/topic59883.html)** · **[Community resource and settings](https://hlds.run/resources/31/)**
+**[Downloads](https://github.com/wopox1337/WHBlocker/releases)** · **[Changelog](CHANGELOG.md)** · **[Release history & sources](RELEASE-PROVENANCE.md)** · **[Original author thread](https://c-s.net.ua/forum/topic59883.html)** · **[Community resource and settings](https://hlds.run/resources/31/)**
 
 ## What the original plugin did
 
